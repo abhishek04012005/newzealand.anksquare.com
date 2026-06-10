@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { marketplaceServices, websiteTypes, mainServices } from '@/data/service'
-import { cities, createCitySlug } from '@/seo/uk'
+import { cities, createCitySlug } from '@/seo/uae'
 import { blogPosts } from '@/data/blog'
 import { SERVICE_MODIFIERS } from '@/seo/serviceModifiers'
 
@@ -17,24 +17,48 @@ export interface SitemapUrl {
  */
 const PRIORITY_MODIFIERS = [
   'best',
+  'no-1',
   'top',
   'toprated',
-  'near-me',
-  'local',
+  'leading',
   'trusted',
   'verified',
-  'expert',
-  'professional',
-  'certified',
   'recommended',
+  'expert',
+  'certified',
+  'professional',
   'premium',
+  'awardwinning',
   'popular',
-  'no-1',
   'fast-growing',
+  'experienced',
+  'advanced',
+  'innovative',
+  'reliable',
+  'guaranteed',
+  'exclusive',
+  'dedicated',
+  'customized',
+  'secure',
+  'luxury',
+  'nationwide',
+  'local',
+  'near-me',
+  'nearby',
+  'online',
+  'instant',
+  'same-day',
+  'emergency',
+  '24x7',
+  'trending',
+  'starter',
+  'affordable',
+  'budget',
+  'cheap',
 ];
 /**
- * uk-only services (cannot be used with non-uk cities)
- * Only generate URLs for these services when city.country === 'uk'
+ * uae-only services (cannot be used with non-uae cities)
+ * Only generate URLs for these services when city.country === 'uae'
  */
 const INDIA_ONLY_SERVICE_SLUGS = new Set([
   'flipkart-account-management',
@@ -50,7 +74,7 @@ const INDIA_ONLY_SERVICE_SLUGS = new Set([
  * Generator for sitemap URLs - yields URLs one at a time to reduce memory usage
  */
 export function* generateSitemapUrlsGenerator(): Generator<SitemapUrl> {
-  const baseUrl = 'https://uk.anksquare.com'
+  const baseUrl = 'https://uae.anksquare.com'
 
   // Static pages
   const staticPages: SitemapUrl[] = [
@@ -110,8 +134,8 @@ export function* generateSitemapUrlsGenerator(): Generator<SitemapUrl> {
     for (let i = 0; i < cities.length; i++) {
       const city = cities[i]
 
-      // Skip uk-only services for non-uk cities
-      if (isIndiaOnlyService && city.country.toLowerCase() !== 'uk') {
+      // Skip uae-only services for non-uae cities
+      if (isIndiaOnlyService && city.country.toLowerCase() !== 'uae') {
         continue
       }
 
