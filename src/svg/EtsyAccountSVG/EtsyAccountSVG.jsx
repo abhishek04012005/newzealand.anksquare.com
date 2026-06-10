@@ -10872,7 +10872,7 @@ const EtsyAccountSVG = (props) => (
             transform: "rotate(180deg)",
           }}
           className="animable"
-          id="elh123n3uaed9"
+          id="elh123n3newzealandd9"
         />
       </g>
     </g>

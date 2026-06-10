@@ -1181,7 +1181,7 @@ const SocialMediaSVG = (props) => (
           fill: "rgb(173, 99, 89)",
           transformOrigin: "195.047px 432.605px",
         }}
-        id="elhtcoj5uaeu6"
+        id="elhtcoj5newzealandu6"
         className="animable"
       />
       <path

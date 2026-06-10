@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next'
 import { marketplaceServices, websiteTypes, mainServices } from '@/data/service'
-import { cities, createCitySlug } from '@/seo/uae'
+import { cities, createCitySlug } from '@/seo/newzealand'
 import { blogPosts } from '@/data/blog'
 import { SERVICE_MODIFIERS } from '@/seo/serviceModifiers'
 
@@ -57,8 +57,8 @@ const PRIORITY_MODIFIERS = [
   'cheap',
 ];
 /**
- * uae-only services (cannot be used with non-uae cities)
- * Only generate URLs for these services when city.country === 'uae'
+ * newzealand-only services (cannot be used with non-newzealand cities)
+ * Only generate URLs for these services when city.country === 'newzealand'
  */
 const INDIA_ONLY_SERVICE_SLUGS = new Set([
   'flipkart-account-management',
@@ -74,7 +74,7 @@ const INDIA_ONLY_SERVICE_SLUGS = new Set([
  * Generator for sitemap URLs - yields URLs one at a time to reduce memory usage
  */
 export function* generateSitemapUrlsGenerator(): Generator<SitemapUrl> {
-  const baseUrl = 'https://uae.anksquare.com'
+  const baseUrl = 'https://newzealand.anksquare.com'
 
   // Static pages
   const staticPages: SitemapUrl[] = [
@@ -134,8 +134,8 @@ export function* generateSitemapUrlsGenerator(): Generator<SitemapUrl> {
     for (let i = 0; i < cities.length; i++) {
       const city = cities[i]
 
-      // Skip uae-only services for non-uae cities
-      if (isIndiaOnlyService && city.country.toLowerCase() !== 'uae') {
+      // Skip newzealand-only services for non-newzealand cities
+      if (isIndiaOnlyService && city.country.toLowerCase() !== 'newzealand') {
         continue
       }
 

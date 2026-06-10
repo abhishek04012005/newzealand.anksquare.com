@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Our Clients - Ank Square Portfolio',
     description: 'Explore our client success stories and completed projects. See the impact of our digital service.',
-    url: 'https://uae.anksquare.com/client',
+    url: 'https://newzealand.anksquare.com/client',
     type: 'website',
   },
   twitter: {
@@ -40,13 +40,13 @@ export default function ClientsPage() {
               '@type': 'CollectionPage',
               name: 'Ank Square Clients',
               description: 'Portfolio of successful projects and clients served by Ank Square',
-              url: 'https://uae.anksquare.com/client',
+              url: 'https://newzealand.anksquare.com/client',
               mainEntity: {
                 '@type': 'Organization',
                 name: 'Ank Square',
-                url: 'https://uae.anksquare.com',
+                url: 'https://newzealand.anksquare.com',
                 description: 'Digital service company providing merchant account management, website development, and digital marketing solutions',
-                logo: 'https://uae.anksquare.com/logo.svg'
+                logo: 'https://newzealand.anksquare.com/logo.svg'
               }
             }),
           }}

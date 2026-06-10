@@ -8,7 +8,7 @@ import {
 
 import CityServiceClient from './city-service-client'
 
-import { getCityFromPath } from '../../../../seo/uae'
+import { getCityFromPath } from '../../../../seo/newzealand'
 
 import {
   extractServiceModifier,
@@ -43,8 +43,8 @@ const allServices = [
   }))
 ]
 
-// uae-only services - these services can only be accessed from uae
-// Full service slugs that are restricted to uae only
+// newzealand-only services - these services can only be accessed from newzealand
+// Full service slugs that are restricted to newzealand only
 const indiaOnlyServices = [
   'flipkart-account-management',
   'blinkit-account-management',
@@ -65,7 +65,7 @@ function isRestrictedOutsideIndia(
   return (
     indiaOnlyServices.includes(serviceSlug) &&
     city &&
-    city.country.toLowerCase() !== 'uae'
+    city.country.toLowerCase() !== 'newzealand'
   )
 }
 
@@ -95,7 +95,7 @@ export async function generateMetadata({
     }
   }
 
-  // Restrict uae-only services
+  // Restrict newzealand-only services
   if (isRestrictedOutsideIndia(serviceSlug, city)) {
     return {
       title: 'Page Not Found',
@@ -135,7 +135,7 @@ export async function generateMetadata({
       openGraph: {
         title,
         description,
-        url: `https://uae.anksquare.com/service/${resolvedParams.slug}/${resolvedParams.segments.join('/')}`,
+        url: `https://newzealand.anksquare.com/service/${resolvedParams.slug}/${resolvedParams.segments.join('/')}`,
         type: 'website'
       },
 
@@ -170,7 +170,7 @@ export async function generateMetadata({
     openGraph: {
       title,
       description,
-      url: `https://uae.anksquare.com/service/${resolvedParams.slug}`,
+      url: `https://newzealand.anksquare.com/service/${resolvedParams.slug}`,
       type: 'website'
     },
 
@@ -213,7 +213,7 @@ export default async function CityServicePage({
     notFound()
   }
 
-  // Restrict uae-only services
+  // Restrict newzealand-only services
   if (isRestrictedOutsideIndia(serviceSlug, city)) {
     notFound()
   }

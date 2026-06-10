@@ -7193,7 +7193,7 @@ const ContactUsSVG = (props) => (
           fill: "rgb(38, 50, 56)",
           transformOrigin: "282.2px 401.77px",
         }}
-        id="elvuaegma6uj"
+        id="elvnewzealandgma6uj"
         className="animable"
       />
       <path

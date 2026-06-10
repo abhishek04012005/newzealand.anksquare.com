@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: `${modifiedTitle} Services - Ank Square`,
       description: service.details.overview,
-      url: `https://uae.anksquare.com/service/${resolvedParams.slug}`,
+      url: `https://newzealand.anksquare.com/service/${resolvedParams.slug}`,
       type: 'website',
     },
     twitter: {

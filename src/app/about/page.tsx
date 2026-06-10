@@ -8,7 +8,7 @@ export const revalidate = 7776000
 
 export const metadata: Metadata = generateSEO({
   ...seoConfigs.about,
-  url: 'https://uae.anksquare.com/about',
+  url: 'https://newzealand.anksquare.com/about',
   image: '/og-image-about.jpg',
 });
 
@@ -18,7 +18,7 @@ const aboutPageSchema = {
   "@type": "AboutPage",
   "name": "About Ank Square - Digital Services Expert",
   "description": details.about.missionStatement,
-  "url": "https://uae.anksquare.com/about",
+  "url": "https://newzealand.anksquare.com/about",
   "mainEntity": {
     "@type": "Organization",
     "name": details.profile.nameCompany,
@@ -30,7 +30,7 @@ const aboutPageSchema = {
       "description": details.about.shortBio
     },
     "foundingDate": "2019", // Based on 5+ years experience
-    "url": "https://uae.anksquare.com",
+    "url": "https://newzealand.anksquare.com",
     "sameAs": [
       details.social.instagram,
       details.social.pinterest,
@@ -44,13 +44,13 @@ const aboutPageSchema = {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://uae.anksquare.com"
+        "item": "https://newzealand.anksquare.com"
       },
       {
         "@type": "ListItem",
         "position": 2,
         "name": "About",
-        "item": "https://uae.anksquare.com/about"
+        "item": "https://newzealand.anksquare.com/about"
       }
     ]
   }

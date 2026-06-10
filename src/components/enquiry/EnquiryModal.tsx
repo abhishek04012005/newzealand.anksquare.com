@@ -117,7 +117,7 @@ export default function EnquiryModal({
 
             service: formData.service,
 
-            source: 'uae.anksquare.com',
+            source: 'newzealand.anksquare.com',
 
             status: 'pending'
           }
@@ -238,7 +238,7 @@ export default function EnquiryModal({
 
                   value={formData.phone}
 
-                  placeholder="Enter phone number (e.g.,+9712025551234)"
+                  placeholder="Enter phone number (e.g.,+642025551234)"
 
                   onChange={e => {
 

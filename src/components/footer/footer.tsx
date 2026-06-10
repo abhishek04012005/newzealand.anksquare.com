@@ -92,7 +92,7 @@ const Footer = () => {
 
                 <div className={styles.bottomBar}>
                     <div className={styles.copyright}>
-                        © {year} <a href="https://uae.anksquare.com" target='_blank' rel="noopener noreferrer">Ank Square Pvt. Ltd.</a> All rights reserved.
+                        © {year} <a href="https://newzealand.anksquare.com" target='_blank' rel="noopener noreferrer">Ank Square Pvt. Ltd.</a> All rights reserved.
                     </div>
                     <div className={styles.social}>
                         {socialLinks.map((link, index) => (
